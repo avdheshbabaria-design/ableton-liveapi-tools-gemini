@@ -172,6 +172,7 @@ send_command('launch_clip', track_index=track_index, scene_index=0)
 - **[Installation Guide](docs/INSTALLATION.md)** - Detailed installation instructions
 - **[API Reference](docs/API_REFERENCE.md)** - Complete list of all 220 tools
 - **[Troubleshooting](docs/TROUBLESHOOTING.md)** - Common issues and solutions
+- **[AI Studio Push-to-Talk Guide](docs/AI_STUDIO_PUSH_TO_TALK.md)** - Configure voice-triggered control workflows
 
 ## Examples
 
